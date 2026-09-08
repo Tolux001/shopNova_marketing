@@ -3,7 +3,7 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>ShopNova — Build Your Dream Storefront in Minutes</title>
+		<title>ShopNova Build Your Dream Storefront</title>
 		<script src="https://cdn.tailwindcss.com"></script>
 		<script>
 			tailwind.config = {
@@ -129,14 +129,20 @@
 					<a href="#faq" class="hover:text-white transition">FAQ</a>
 				</div>
 				<div class="flex items-center gap-3">
-					<button
-						class="hidden sm:block text-sm text-slate-300 hover:text-white transition">
+					<a
+						href="https://www.shopnova.app/auth/login"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="hidden sm:block text-sm text-slate-300 hover:text-white transition cursor-pointer">
 						Sign in
-					</button>
-					<button
-						class="text-sm font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-slate-200 transition shadow-lg">
+					</a>
+					<a
+						href="https://www.shopnova.app/auth/register"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="text-sm font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-slate-200 transition shadow-lg cursor-pointer">
 						Start Free
-					</button>
+					</a>
 				</div>
 			</div>
 		</nav>
@@ -405,10 +411,13 @@
 							<div id="features-toggles" class="space-y-2"></div>
 						</div>
 
-						<button
-							class="w-full py-3.5 rounded-xl font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-[1.02] transition">
-							Generate & Deploy 🚀
-						</button>
+						<a
+							href="https://www.shopnova.app/auth/login"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="w-full py-3.5 rounded-xl font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-[1.02] transition cursor-pointer">
+							Generate Storefront Now
+						</a>
 					</div>
 
 					<!-- PREVIEW -->
@@ -477,14 +486,17 @@
 						</p>
 						<ul class="mt-6 space-y-3 text-sm text-slate-300">
 							<li>✓ 1 store</li>
-							<li>✓ 3 pages</li>
+							<li>✓ 4 pages</li>
 							<li>✓ Basic themes</li>
 							<li>✓ ShopNova subdomain</li>
 						</ul>
-						<button
-							class="w-full mt-8 py-3 rounded-xl font-semibold glass hover:bg-white/10 transition">
+						<a
+							href="https://www.shopnova.app/auth/register"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="w-full mt-8 py-3 rounded-xl font-semibold glass hover:bg-white/10 transition cursor-pointer">
 							Get started
-						</button>
+						</a>
 					</div>
 					<div
 						class="reveal glass rounded-3xl p-8 border-2 border-purple-500/50 relative scale-[1.03] bg-gradient-to-b from-purple-500/10 to-transparent">
@@ -498,6 +510,7 @@
 							$29<span class="text-base text-slate-400 font-normal">/mo</span>
 						</p>
 						<ul class="mt-6 space-y-3 text-sm text-slate-300">
+							<li>✓ 4 pages</li>
 							<li>✓ Unlimited stores</li>
 							<li>✓ All pages & features</li>
 							<li>✓ Custom domain</li>
@@ -505,8 +518,8 @@
 							<li>✓ Priority support</li>
 						</ul>
 						<button
-							class="w-full mt-8 py-3 rounded-xl font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-[1.02] transition">
-							Start free trial
+							class="w-full mt-8 py-3 rounded-xl font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-[1.02] transition cursor-pointer">
+							Contact Sales
 						</button>
 					</div>
 					<div class="reveal glass rounded-3xl p-8">
@@ -520,7 +533,7 @@
 							<li>✓ SLA & support</li>
 						</ul>
 						<button
-							class="w-full mt-8 py-3 rounded-xl font-semibold glass hover:bg-white/10 transition">
+							class="w-full mt-8 py-3 rounded-xl font-semibold glass hover:bg-white/10 transition cursor-pointer">
 							Contact sales
 						</button>
 					</div>
@@ -552,10 +565,13 @@
 						Join thousands of creators building beautiful stores with ShopNova.
 						No credit card required.
 					</p>
-					<button
-						class="mt-8 px-8 py-4 rounded-full font-semibold bg-white text-purple-600 hover:scale-105 transition relative shadow-lg">
+					<a
+						href="https://www.shopnova.app/auth/login"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="mt-8 px-8 py-4 rounded-full font-semibold bg-white text-purple-600 hover:scale-105 transition relative shadow-lg cursor-pointer">
 						Start building free →
-					</button>
+					</a>
 				</div>
 			</div>
 		</section>
@@ -565,11 +581,10 @@
 			<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
 				<div>
 					<div class="flex items-center gap-2 mb-3">
-						<div
-							class="w-8 h-8 rounded-lg bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center font-display font-bold">
-							S
-						</div>
-						<span class="font-display font-bold text-lg">ShopNova</span>
+						<img
+							src="/shopnova.png"
+							alt="ShopNova logo"
+							class="w-8 h-8 rounded-lg" />
 					</div>
 					<p class="text-slate-500 text-sm">
 						The fastest way to generate a beautiful e-commerce storefront.
@@ -601,7 +616,7 @@
 			</div>
 			<div
 				class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-white/5 text-center text-slate-500 text-sm">
-				© 2024 ShopNova. Built for creators everywhere.
+				© 2026 ShopNova. Built for creators everywhere.
 			</div>
 		</footer>
 
@@ -656,10 +671,10 @@
 			];
 			const allPages = ["Home", "Shop", "Product", "About", "Blog", "Contact"];
 			const allFeatures = [
-				{ id: "wishlist", label: "Wishlist ❤️" },
-				{ id: "reviews", label: "Reviews ⭐" },
-				{ id: "search", label: "Search 🔍" },
-				{ id: "chat", label: "Live chat 💬" },
+				{ id: "wishlist", label: "Wishlist " },
+				{ id: "reviews", label: "Reviews " },
+				{ id: "search", label: "Search " },
+				{ id: "chat", label: "Live chat " },
 			];
 
 			const state = {
