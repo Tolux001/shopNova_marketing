@@ -107,6 +107,37 @@
 		<div
 			class="fixed bottom-[-15%] right-[-5%] w-[500px] h-[500px] bg-pink-500/20 rounded-full blur-[130px] pointer-events-none animate-glow"></div>
 
+		<!-- Demo modal -->
+		<div
+			id="demoModal"
+			class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="demoModalTitle">
+			<div
+				class="relative flex h-[min(86vh,800px)] w-full max-w-6xl flex-col overflow-hidden rounded-2xl border border-white/10 bg-[#0d0b16] shadow-2xl shadow-purple-950/50">
+				<div
+					class="flex items-center justify-between border-b border-white/10 px-5 py-4">
+					<h2 id="demoModalTitle" class="font-display text-lg font-semibold">
+						ShopAmiora demo
+					</h2>
+					<button
+						id="closeDemoButton"
+						type="button"
+						class="rounded-full p-2 text-2xl leading-none text-slate-300 transition hover:bg-white/10 hover:text-white"
+						aria-label="Close demo">
+						&times;
+					</button>
+				</div>
+				<iframe
+					class="min-h-0 flex-1 bg-white"
+					src="https://www.shopamiora.shopnova.app/"
+					title="ShopAmiora - ShopNova"
+					loading="lazy"
+					allow="fullscreen"></iframe>
+			</div>
+		</div>
+
 		<!-- NAV -->
 		<nav
 			class="fixed top-0 inset-x-0 z-50 transition-all duration-300"
@@ -156,16 +187,18 @@
 							class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-xs font-medium text-purple-200 mb-6 reveal">
 							<span
 								class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
-							No code. Launch in minutes.
+							Launch in minutes.
 						</div>
 						<h1
 							class="font-display text-5xl md:text-6xl xl:text-7xl font-bold leading-[1.05] tracking-tight reveal">
-							Generate a<br /><span class="gradient-text">stunning store</span
-							><br />without writing code.
+							Create a<br /><span class="gradient-text"
+								>stunning online store</span
+							><br />for your brand.
 						</h1>
 						<p class="mt-6 text-lg text-slate-400 max-w-md reveal">
-							ShopNova lets you pick a name, theme palette, pages and features —
-							then instantly preview a polished, production-ready storefront.
+							At ShopNova you can pick your brand name, theme palette, pages and
+							features, and we instantly create an e-commerce store polished,
+							with a production-ready storefront.
 						</p>
 						<div class="mt-8 flex flex-wrap gap-4 reveal">
 							<a
@@ -174,6 +207,8 @@
 								Build your store →
 							</a>
 							<button
+								id="watchDemoButton"
+								type="button"
 								class="px-6 py-3.5 rounded-full font-semibold glass hover:bg-white/10 transition">
 								▶ Watch demo
 							</button>
@@ -204,7 +239,7 @@
 									<span class="w-3 h-3 rounded-full bg-yellow-400"></span>
 									<span class="w-3 h-3 rounded-full bg-green-400"></span>
 									<span class="ml-3 text-xs text-slate-500"
-										>luna-boutique.shopnova.app</span
+										>https://www.shopamiora.shopnova.app/</span
 									>
 								</div>
 								<div class="p-5 bg-gradient-to-br from-purple-50 to-pink-50">
@@ -254,7 +289,8 @@
 			<div
 				class="max-w-7xl mx-auto px-6 flex flex-wrap items-center justify-center gap-x-12 gap-y-4 opacity-50 text-sm font-display font-semibold">
 				<span>NEBULA</span><span>Vertex</span><span>PRISMA</span
-				><span>Orbitly</span><span>Zenith</span><span>Kairo</span>
+				><span>Orbitly</span><span>Zenith</span><span>Kairo</span
+				><span>LagosLife</span><span>Zenith</span>
 			</div>
 		</section>
 
@@ -270,8 +306,8 @@
 						Configure. Preview. Launch.
 					</h2>
 					<p class="text-slate-400 mt-4">
-						A complete toolkit to spin up a beautiful, functional online store —
-						all from a single dashboard.
+						A complete idea list to spin up a beautiful, functional online store
+						for your business.
 					</p>
 				</div>
 				<div class="grid md:grid-cols-3 gap-6">
@@ -319,7 +355,7 @@
 						</div>
 						<h3 class="font-display font-bold text-xl mb-2">Live Preview</h3>
 						<p class="text-slate-400 text-sm">
-							See a polished storefront mockup update in real time as you tweak
+							See a polished storefront update in real time with serial tweaked
 							settings.
 						</p>
 					</div>
@@ -428,7 +464,7 @@
 								<span class="w-3 h-3 rounded-full bg-yellow-400"></span>
 								<span class="w-3 h-3 rounded-full bg-green-400"></span>
 								<span id="urlBar" class="ml-3 text-xs text-slate-400 truncate"
-									>luna-boutique.shopnova.app</span
+									>https://www.shopamiora.shopnova.app/</span
 								>
 							</div>
 							<div
@@ -482,13 +518,17 @@
 						<h3 class="font-display font-bold text-xl">Starter</h3>
 						<p class="text-slate-400 text-sm mt-1">For side projects</p>
 						<p class="font-display text-4xl font-bold mt-5">
-							$0<span class="text-base text-slate-400 font-normal">/mo</span>
+							₦4,999<span class="text-base text-slate-400 font-normal"
+								>/mo</span
+							>
 						</p>
 						<ul class="mt-6 space-y-3 text-sm text-slate-300">
 							<li>✓ 1 store</li>
 							<li>✓ 4 pages</li>
 							<li>✓ Basic themes</li>
 							<li>✓ ShopNova subdomain</li>
+							<li>✓ Basic support</li>
+							<li>✓ Email notifications</li>
 						</ul>
 						<a
 							href="https://www.shopnova.app/auth/register"
@@ -507,14 +547,15 @@
 						<h3 class="font-display font-bold text-xl">Pro</h3>
 						<p class="text-slate-400 text-sm mt-1">For growing brands</p>
 						<p class="font-display text-4xl font-bold mt-5">
-							$29<span class="text-base text-slate-400 font-normal">/mo</span>
+							₦29,999<span class="text-base text-slate-400 font-normal"
+								>/mo</span
+							>
 						</p>
 						<ul class="mt-6 space-y-3 text-sm text-slate-300">
-							<li>✓ 4 pages</li>
+							<li>✓ Starter Pack</li>
 							<li>✓ Unlimited stores</li>
 							<li>✓ All pages & features</li>
 							<li>✓ Custom domain</li>
-							<li>✓ Code export</li>
 							<li>✓ Priority support</li>
 						</ul>
 						<button
@@ -563,7 +604,6 @@
 					</h2>
 					<p class="text-white/80 mt-4 relative max-w-lg mx-auto">
 						Join thousands of creators building beautiful stores with ShopNova.
-						No credit card required.
 					</p>
 					<a
 						href="https://www.shopnova.app/auth/login"
@@ -936,6 +976,34 @@
 					nav.classList.add("glass", "shadow-lg");
 				} else {
 					nav.classList.remove("glass", "shadow-lg");
+				}
+			});
+
+			// ---------- DEMO MODAL ----------
+			const demoModal = document.getElementById("demoModal");
+			const watchDemoButton = document.getElementById("watchDemoButton");
+			const closeDemoButton = document.getElementById("closeDemoButton");
+
+			function closeDemo() {
+				demoModal.classList.add("hidden");
+				demoModal.classList.remove("flex");
+				document.body.classList.remove("overflow-hidden");
+				watchDemoButton.focus();
+			}
+
+			watchDemoButton.addEventListener("click", () => {
+				demoModal.classList.remove("hidden");
+				demoModal.classList.add("flex");
+				document.body.classList.add("overflow-hidden");
+				closeDemoButton.focus();
+			});
+			closeDemoButton.addEventListener("click", closeDemo);
+			demoModal.addEventListener("click", (event) => {
+				if (event.target === demoModal) closeDemo();
+			});
+			document.addEventListener("keydown", (event) => {
+				if (event.key === "Escape" && !demoModal.classList.contains("hidden")) {
+					closeDemo();
 				}
 			});
 		</script>
