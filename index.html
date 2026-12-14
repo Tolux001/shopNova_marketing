@@ -138,6 +138,179 @@
 			</div>
 		</div>
 
+		<!-- Contact form modal -->
+		<div
+			id="contactModal"
+			class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="contactModalTitle">
+			<div
+				class="relative max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-2xl border border-white/10 bg-[#0d0b16] p-6 shadow-2xl shadow-purple-950/50">
+				<div class="mb-6 flex items-center justify-between">
+					<h2 id="contactModalTitle" class="font-display text-xl font-semibold">
+						Get in touch with ShopNova
+					</h2>
+					<button
+						id="closeContactButton"
+						type="button"
+						class="rounded-full p-2 text-2xl leading-none text-slate-300 transition hover:bg-white/10 hover:text-white"
+						aria-label="Close contact form">
+						&times;
+					</button>
+				</div>
+				<p class="mb-5 text-sm text-slate-400">
+					Tell us about your business so we can help you get started.
+				</p>
+				<form
+					id="contactForm"
+					action="https://api.web3forms.com/submit"
+					method="POST"
+					class="space-y-4">
+					<input
+						type="hidden"
+						name="access_key"
+						value="97dda35a-a0fa-47b1-93c5-123bfad23f0d" />
+					<div>
+						<label for="contactName" class="mb-2 block text-sm font-medium"
+							>Name</label
+						>
+						<input
+							id="contactName"
+							type="text"
+							name="name"
+							autocomplete="name"
+							required
+							class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-purple-400 focus:ring-2 focus:ring-purple-500/30" />
+					</div>
+					<div>
+						<label for="contactEmail" class="mb-2 block text-sm font-medium"
+							>Email</label
+						>
+						<input
+							id="contactEmail"
+							type="email"
+							name="email"
+							autocomplete="email"
+							required
+							class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-purple-400 focus:ring-2 focus:ring-purple-500/30" />
+					</div>
+					<div>
+						<label for="contactPhone" class="mb-2 block text-sm font-medium"
+							>Phone number (WhatsApp preferred)</label
+						>
+						<input
+							id="contactPhone"
+							type="tel"
+							name="phone_number"
+							autocomplete="tel"
+							placeholder="Include your country code"
+							required
+							class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-purple-400 focus:ring-2 focus:ring-purple-500/30" />
+					</div>
+					<div>
+						<label for="businessName" class="mb-2 block text-sm font-medium"
+							>Business name</label
+						>
+						<input
+							id="businessName"
+							type="text"
+							name="business_name"
+							autocomplete="organization"
+							required
+							class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-purple-400 focus:ring-2 focus:ring-purple-500/30" />
+					</div>
+					<div>
+						<label for="colorPreference" class="mb-2 block text-sm font-medium"
+							>Color preference</label
+						>
+						<input
+							id="colorPreference"
+							type="text"
+							name="color_preference"
+							placeholder="e.g. navy and gold"
+							required
+							class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-purple-400 focus:ring-2 focus:ring-purple-500/30" />
+					</div>
+					<div>
+						<label for="contactCountry" class="mb-2 block text-sm font-medium"
+							>Country</label
+						>
+						<input
+							id="contactCountry"
+							type="text"
+							name="country"
+							autocomplete="country-name"
+							required
+							class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-purple-400 focus:ring-2 focus:ring-purple-500/30" />
+					</div>
+					<fieldset class="space-y-3">
+						<legend class="mb-2 text-sm font-medium">
+							What type of business do you own?
+						</legend>
+						<label
+							for="starterBusiness"
+							class="flex cursor-pointer gap-3 rounded-xl border border-white/10 bg-white/5 p-4 transition hover:border-purple-400/60">
+							<input
+								id="starterBusiness"
+								type="radio"
+								name="business_type"
+								value="Starter Business"
+								required
+								class="mt-1 accent-purple-500" />
+							<span>
+								<span class="block font-medium">Starter Business</span>
+								<span class="mt-1 block text-sm text-slate-400"
+									>I'm testing my ideas with real customers, and preparing to
+									register my company</span
+								>
+							</span>
+						</label>
+						<label
+							for="registeredBusiness"
+							class="flex cursor-pointer gap-3 rounded-xl border border-white/10 bg-white/5 p-4 transition hover:border-purple-400/60">
+							<input
+								id="registeredBusiness"
+								type="radio"
+								name="business_type"
+								value="Registered Business"
+								class="mt-1 accent-purple-500" />
+							<span>
+								<span class="block font-medium">Registered Business</span>
+								<span class="mt-1 block text-sm text-slate-400"
+									>My business has the approval, documentation, and licences
+									required to operate legally</span
+								>
+							</span>
+						</label>
+					</fieldset>
+					<div>
+						<label for="weeklyOrders" class="mb-2 block text-sm font-medium"
+							>How many orders do you get weekly?</label
+						>
+						<input
+							id="weeklyOrders"
+							type="number"
+							name="weekly_orders"
+							min="0"
+							step="1"
+							required
+							class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-white outline-none transition placeholder:text-slate-500 focus:border-purple-400 focus:ring-2 focus:ring-purple-500/30" />
+					</div>
+					<p
+						id="contactFormStatus"
+						class="text-sm"
+						role="status"
+						aria-live="polite"></p>
+					<button
+						type="submit"
+						class="w-full rounded-xl bg-gradient-to-r from-purple-500 to-pink-500 px-5 py-3 font-semibold shadow-lg shadow-purple-500/30 transition hover:scale-[1.02] disabled:cursor-not-allowed disabled:opacity-60">
+						Send details
+					</button>
+				</form>
+			</div>
+		</div>
+
 		<!-- NAV -->
 		<nav
 			class="fixed top-0 inset-x-0 z-50 transition-all duration-300"
@@ -160,20 +333,14 @@
 					<a href="#faq" class="hover:text-white transition">FAQ</a>
 				</div>
 				<div class="flex items-center gap-3">
-					<a
-						href="https://www.shopnova.app/auth/login"
-						target="_blank"
-						rel="noopener noreferrer"
+					<button
+						type="button"
+						data-open-contact-modal
+						aria-haspopup="dialog"
+						aria-controls="contactModal"
 						class="hidden sm:block text-sm text-slate-300 hover:text-white transition cursor-pointer">
 						Sign in
-					</a>
-					<a
-						href="https://www.shopnova.app/auth/register"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="text-sm font-semibold px-4 py-2 rounded-full bg-white text-black hover:bg-slate-200 transition shadow-lg cursor-pointer">
-						Start Free
-					</a>
+					</button>
 				</div>
 			</div>
 		</nav>
@@ -447,13 +614,14 @@
 							<div id="features-toggles" class="space-y-2"></div>
 						</div>
 
-						<a
-							href="https://www.shopnova.app/auth/login"
-							target="_blank"
-							rel="noopener noreferrer"
+						<button
+							type="button"
+							data-open-contact-modal
+							aria-haspopup="dialog"
+							aria-controls="contactModal"
 							class="w-full py-3.5 rounded-xl font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-[1.02] transition cursor-pointer">
 							Generate Storefront Now
-						</a>
+						</button>
 					</div>
 
 					<!-- PREVIEW -->
@@ -530,13 +698,6 @@
 							<li>✓ Basic support</li>
 							<li>✓ Email notifications</li>
 						</ul>
-						<a
-							href="https://www.shopnova.app/auth/register"
-							target="_blank"
-							rel="noopener noreferrer"
-							class="w-full mt-8 py-3 rounded-xl font-semibold glass hover:bg-white/10 transition cursor-pointer">
-							Get started
-						</a>
 					</div>
 					<div
 						class="reveal glass rounded-3xl p-8 border-2 border-purple-500/50 relative scale-[1.03] bg-gradient-to-b from-purple-500/10 to-transparent">
@@ -605,13 +766,6 @@
 					<p class="text-white/80 mt-4 relative max-w-lg mx-auto">
 						Join thousands of creators building beautiful stores with ShopNova.
 					</p>
-					<a
-						href="https://www.shopnova.app/auth/login"
-						target="_blank"
-						rel="noopener noreferrer"
-						class="mt-8 px-8 py-4 rounded-full font-semibold bg-white text-purple-600 hover:scale-105 transition relative shadow-lg cursor-pointer">
-						Start building free →
-					</a>
 				</div>
 			</div>
 		</section>
@@ -1004,6 +1158,79 @@
 			document.addEventListener("keydown", (event) => {
 				if (event.key === "Escape" && !demoModal.classList.contains("hidden")) {
 					closeDemo();
+				}
+			});
+
+			// ---------- CONTACT MODAL ----------
+			const contactModal = document.getElementById("contactModal");
+			const contactForm = document.getElementById("contactForm");
+			const closeContactButton = document.getElementById("closeContactButton");
+			const contactFormStatus = document.getElementById("contactFormStatus");
+			const contactSubmitButton = contactForm.querySelector(
+				'button[type="submit"]',
+			);
+			let contactModalTrigger;
+
+			function closeContactModal() {
+				contactModal.classList.add("hidden");
+				contactModal.classList.remove("flex");
+				document.body.classList.remove("overflow-hidden");
+				contactModalTrigger.focus();
+			}
+
+			document.querySelectorAll("[data-open-contact-modal]").forEach((button) => {
+				button.addEventListener("click", () => {
+					contactModalTrigger = button;
+					contactFormStatus.textContent = "";
+					contactModal.classList.remove("hidden");
+					contactModal.classList.add("flex");
+					document.body.classList.add("overflow-hidden");
+					document.getElementById("contactName").focus();
+				});
+			});
+
+			closeContactButton.addEventListener("click", closeContactModal);
+			contactModal.addEventListener("click", (event) => {
+				if (event.target === contactModal) closeContactModal();
+			});
+			document.addEventListener("keydown", (event) => {
+				if (
+					event.key === "Escape" &&
+					!contactModal.classList.contains("hidden")
+				) {
+					closeContactModal();
+				}
+			});
+
+			contactForm.addEventListener("submit", async (event) => {
+				event.preventDefault();
+				contactSubmitButton.disabled = true;
+				contactSubmitButton.textContent = "Sending...";
+				contactFormStatus.textContent = "";
+				contactFormStatus.classList.remove("text-red-400", "text-green-400");
+
+				try {
+					const response = await fetch(contactForm.action, {
+						method: "POST",
+						body: new FormData(contactForm),
+					});
+					const data = await response.json();
+
+					if (!response.ok || !data.success) {
+						throw new Error(data.message || "Your message could not be sent.");
+					}
+
+					contactForm.reset();
+					contactFormStatus.textContent =
+						"Thanks! Your message has been sent.";
+					contactFormStatus.classList.add("text-green-400");
+				} catch (error) {
+					contactFormStatus.textContent =
+						error.message || "Something went wrong. Please try again.";
+					contactFormStatus.classList.add("text-red-400");
+				} finally {
+					contactSubmitButton.disabled = false;
+					contactSubmitButton.textContent = "Send details";
 				}
 			});
 		</script>
