@@ -338,8 +338,8 @@
 						data-open-contact-modal
 						aria-haspopup="dialog"
 						aria-controls="contactModal"
-						class="hidden sm:block text-sm text-slate-300 hover:text-white transition cursor-pointer">
-						Sign in
+						class="px-6 py-3.5 rounded-full font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-105 transition">
+						Get your store →
 					</button>
 				</div>
 			</div>
@@ -368,11 +368,14 @@
 							with a production-ready storefront.
 						</p>
 						<div class="mt-8 flex flex-wrap gap-4 reveal">
-							<a
-								href="#builder"
+							<button
+								type="button"
+								data-open-contact-modal
+								aria-haspopup="dialog"
+								aria-controls="contactModal"
 								class="px-6 py-3.5 rounded-full font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-105 transition">
-								Build your store →
-							</a>
+								Get your store →
+							</button>
 							<button
 								id="watchDemoButton"
 								type="button"
@@ -690,7 +693,7 @@
 								>/mo</span
 							>
 						</p>
-						<ul class="mt-6 space-y-3 text-sm text-slate-300">
+						<ul class="my-6 space-y-3 text-sm text-slate-300">
 							<li>✓ 1 store</li>
 							<li>✓ 4 pages</li>
 							<li>✓ Basic themes</li>
@@ -698,6 +701,14 @@
 							<li>✓ Basic support</li>
 							<li>✓ Email notifications</li>
 						</ul>
+						<button
+							type="button"
+							data-open-contact-modal
+							aria-haspopup="dialog"
+							aria-controls="contactModal"
+							class="px-6 py-3.5 rounded-full font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-105 transition">
+							Get your store →
+						</button>
 					</div>
 					<div
 						class="reveal glass rounded-3xl p-8 border-2 border-purple-500/50 relative scale-[1.03] bg-gradient-to-b from-purple-500/10 to-transparent">
@@ -712,7 +723,7 @@
 								>/mo</span
 							>
 						</p>
-						<ul class="mt-6 space-y-3 text-sm text-slate-300">
+						<ul class="my-6 space-y-3 text-sm text-slate-300">
 							<li>✓ Starter Pack</li>
 							<li>✓ Unlimited stores</li>
 							<li>✓ All pages & features</li>
@@ -720,7 +731,11 @@
 							<li>✓ Priority support</li>
 						</ul>
 						<button
-							class="w-full mt-8 py-3 rounded-xl font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-[1.02] transition cursor-pointer">
+							type="button"
+							data-open-contact-modal
+							aria-haspopup="dialog"
+							aria-controls="contactModal"
+							class="w-full px-6 py-3.5 rounded-lg font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-105 transition">
 							Contact Sales
 						</button>
 					</div>
@@ -735,6 +750,10 @@
 							<li>✓ SLA & support</li>
 						</ul>
 						<button
+							type="button"
+							data-open-contact-modal
+							aria-haspopup="dialog"
+							aria-controls="contactModal"
 							class="w-full mt-8 py-3 rounded-xl font-semibold glass hover:bg-white/10 transition cursor-pointer">
 							Contact sales
 						</button>
@@ -763,9 +782,17 @@
 					<h2 class="font-display text-3xl md:text-5xl font-bold relative">
 						Ready to launch your store?
 					</h2>
-					<p class="text-white/80 mt-4 relative max-w-lg mx-auto">
+					<p class="text-white/80 my-4 relative max-w-lg mx-auto">
 						Join thousands of creators building beautiful stores with ShopNova.
 					</p>
+					<button
+						type="button"
+						data-open-contact-modal
+						aria-haspopup="dialog"
+						aria-controls="contactModal"
+						class="px-6 py-3.5 rounded-full font-semibold bg-gradient-to-r from-purple-500 to-pink-500 shadow-lg shadow-purple-500/30 hover:scale-105 transition">
+						Get your store →
+					</button>
 				</div>
 			</div>
 		</section>
@@ -1063,7 +1090,7 @@
 			const faqs = [
 				{
 					q: "Do I need to know how to code?",
-					a: "Not at all. ShopNova generates everything visually. Advanced users can export the Next.js + TypeScript codebase.",
+					a: "Not at all. ShopNova generates everything visually.",
 				},
 				{
 					q: "Can I use my own domain?",
@@ -1071,11 +1098,11 @@
 				},
 				{
 					q: "What does the generated store use?",
-					a: "Every store is built on Next.js, TypeScript and Tailwind CSS — fully responsive and production-ready.",
+					a: "Every store is built on Next.js, TypeScript and Tailwind CSS fully responsive and production-ready.",
 				},
 				{
 					q: "Is there a free plan?",
-					a: "Absolutely. The Starter plan is free forever and includes one store with three pages.",
+					a: "Absolutely. The Starter plan is free forever.",
 				},
 			];
 			const faqList = document.getElementById("faqList");
@@ -1178,16 +1205,18 @@
 				contactModalTrigger.focus();
 			}
 
-			document.querySelectorAll("[data-open-contact-modal]").forEach((button) => {
-				button.addEventListener("click", () => {
-					contactModalTrigger = button;
-					contactFormStatus.textContent = "";
-					contactModal.classList.remove("hidden");
-					contactModal.classList.add("flex");
-					document.body.classList.add("overflow-hidden");
-					document.getElementById("contactName").focus();
+			document
+				.querySelectorAll("[data-open-contact-modal]")
+				.forEach((button) => {
+					button.addEventListener("click", () => {
+						contactModalTrigger = button;
+						contactFormStatus.textContent = "";
+						contactModal.classList.remove("hidden");
+						contactModal.classList.add("flex");
+						document.body.classList.add("overflow-hidden");
+						document.getElementById("contactName").focus();
+					});
 				});
-			});
 
 			closeContactButton.addEventListener("click", closeContactModal);
 			contactModal.addEventListener("click", (event) => {
@@ -1221,8 +1250,7 @@
 					}
 
 					contactForm.reset();
-					contactFormStatus.textContent =
-						"Thanks! Your message has been sent.";
+					contactFormStatus.textContent = "Thanks! Your message has been sent.";
 					contactFormStatus.classList.add("text-green-400");
 				} catch (error) {
 					contactFormStatus.textContent =
